@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Book{% endblock %}
+
+{% block body %}
+    <h1>Edit Book</h1>
+
+    {{ include('book/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <div class="d-flex flex-column flex-sm-row gap-2 mt-4">
+        <a href="{{ path('app_book_index') }}" class="btn btn-sm btn-secondary">Back to list</a>
+        {{ include('book/_delete_form.html.twig') }}
+    </div>
+{% endblock %}

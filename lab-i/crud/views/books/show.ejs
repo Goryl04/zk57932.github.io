@@ -1,0 +1,15 @@
+<%- include('../partials/header') %>
+<h1><%= book.title %></h1>
+<article>
+    <p><strong>Author:</strong> <%= book.author %></p>
+    <p><strong>Year Published:</strong> <%= book.year_published %></p>
+</article>
+
+<a href="/books/<%= book.id %>/edit">Edit</a>
+<form action="/books/delete" method="post" style="display:inline;">
+    <input type="hidden" name="id" value="<%= book.id %>">
+    <button type="submit" onclick="return confirm('Are you sure?')">Delete</button>
+</form>
+<br><br>
+<a href="/books">Back to list</a>
+<%- include('../partials/footer') %>

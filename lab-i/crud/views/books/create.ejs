@@ -1,0 +1,27 @@
+<%- include('../partials/header') %>
+<h1>Create Book</h1>
+
+<form action="/books/create" method="post" class="edit-form">
+    <div class="form-group">
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" value="">
+    </div>
+
+    <div class="form-group">
+        <label for="author">Author</label>
+        <input type="text" id="author" name="author" value="">
+    </div>
+
+    <div class="form-group">
+        <label for="year_published">Year Published</label>
+        <input type="number" id="year_published" name="year_published" value="">
+    </div>
+
+    <div class="form-group">
+        <label></label>
+        <input type="submit" value="Submit">
+    </div>
+</form>
+
+<a href="/books">Back to list</a>
+<%- include('../partials/footer') %>
